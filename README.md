@@ -1,47 +1,87 @@
 # Hi, I'm Ole Herland 👋
 
-Founder of [Iniva](https://iniva.no) — a small software studio where we
-build our own products and take on a limited amount of consulting.
+I don't have a great label anymore, after the big AI-revolution.
+Originally a full-stack developer with strong infrastructure experience.
+Now I've become part human, part machine, part AI. I get things done.
 
-I craft products, write about software, and obsess over building things
-that are simple, useful, and hold up over time.
+I've always had a passion for building things that feel simple, but still
+solve complex problems. There is just a certain smell when you get it right
+that is so satisfying.
 
 ## Products
 
-- [Odett](https://herland.me/projects/odett)
-  — A new product taking shape. Details coming soon
-- [PCKasse for WooCommerce](https://pckasse-for-woocommerce.no/)
-  — Self-service integration that connects PCKasse point-of-sale
-  with WooCommerce stores
-- [Quick3 for WooCommerce](https://quick3-for-woocommerce.no/en/)
-  — WordPress plugin that syncs Quick3 ERP with WooCommerce.
-  Products, prices, and inventory — always up to date
+I founded the software studio [Iniva](https://iniva.no).
+
+### [Odett](https://odett.ai)
+
+Odett is a Voice-to-text app for MacOS. it spawned out of my need to get a really
+strong voice to text app for my own use. I was tired of other apps butchering my
+dictations, and adding their own words and voice. Therefore we build Odett for
+ourselves, and also made it available for everyone to use.
+
+### [PCKasse for WooCommerce](https://pckasse-for-woocommerce.no/)
+
+This is an integration between a norwegian Point-of-Sale system and WooCommerce.
+We sync products, categories, customers, etc up to WooCommerce, and then orders
+back into their PoS system so they basically get a headless WooCommerce store.
+
+This has been a success in terms of clients really wanting and liking it, so
+we are planning to work harder on marketing and selling it.
+
+### [Quick3 for WooCommerce](https://quick3-for-woocommerce.no/en/)
+
+this product is pretty similar to PCkasse for WooCommerce, but this is a
+WordPress plugin that syncs between Quick3 (ERP system) and WooCommerce.
 
 ## Open Source
 
-✨ [rizz.sh](https://github.com/Gogoro/rizz)
-— A TUI for reviewing your own diffs before committing.
+These open source projects has been mostly for fun, and to share some of the
+tools I use pretty often to work faster.
+
+### ✨ [rizz.sh](https://github.com/Gogoro/rizz)
+
+A TUI for reviewing your own diffs before committing.
 Like GitHub's Files Changed tab, but cozy and in your terminal
 
-📝 [marg.sh](https://github.com/Gogoro/marg.sh)
-— A terminal markdown editor with vim keys and soft-wrapped prose.
-Word-doc feel for your notes, no forever-long lines
+I use this quite often to review changes my agents has done in a repo before
+pushing it up to github.
+
+### 📝 [marg.sh](https://github.com/Gogoro/marg.sh)
+
+A terminal markdown editor with vim keys and soft-wrapped prose.
+Now that there is so much markdown, I've used this to edit files faster
+without leaving the terminal, but still have a solid markdown experience.
 
 ## Consulting
 
-- [Veniro](https://veniro.no)
-  — Sub-consulting for a range of their clients across
-  full-stack web work
-- [Lappeliten](https://lappeliten.no)
-  — Full-stack consulting — rebuilding the tech stack for this
-  global name-label business
-- [NIBIO Fenologi](https://fenologi.nibio.no)
-  — Phenology data collection across Nordic schools
-- [Naturoppdraget](https://naturoppdraget.no)
-  — Nature education program for kindergarten children
+I'm mostly fully booked in terms of consulting, but if you have anything interesting
+don't hesitate to get in touch. I try to make room for new clients from time to time.
 
-Past projects and businesses listed on
-[herland.me](https://herland.me).
+### Inkeria
+
+I work as a technical consultant doing infrastructure, programming,
+maintenance, support, automation and more. Full-full-stack.
+
+- [Lappeliten](https://lappeliten.no)
+- [namelabels.com](https://namelabels.com/)
+- [lappeliten.se](https://lappeliten.se/)
+- [kleberli.de](https://kleberli.de/)
+- [kleberli.at](https://kleberli.at/)
+- [hipi.co.uk](https://hipi.co.uk/)
+- [hipi-kids.nl](https://hipi-kids.nl/)
+- [hipi.fr](https://hipi.fr/).
+
+### [Veniro](https://veniro.no)
+
+I sub-contract for a range of their clients, including but limited to:
+
+- [NIBIO Fenologi](https://fenologi.nibio.no) - Phenology data collection across Nordic schools.
+- [Naturoppdraget](https://naturoppdraget.no) - Nature education program for kindergarten children.
+- [Kvitten](https://www.kvitten.no/) - Digital invoices for brick and mortar stores.
+
+### Historical
+
+I've worked with a range of clients from no-revenues to $100M+ yearly revenues.
 
 ## 📫 Get in touch
 
