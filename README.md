@@ -1,7 +1,7 @@
 # Hi, I'm Ole Herland 👋
 
-I don't have a great label anymore, after the big AI-revolution.
-Originally a full-stack developer with strong infrastructure experience.
+My label used to be full-full-Stack developer (yes, 2x full).
+I'm way to curious to stay in one domain, so I've always stacked up skills.
 Now I've become part human, part machine, part AI. I get things done.
 
 I've always had a passion for building things that feel simple, but still
