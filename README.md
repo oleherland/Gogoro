@@ -38,7 +38,7 @@ WordPress plugin that syncs between Quick3 (ERP system) and WooCommerce.
 These open source projects has been mostly for fun, and to share some of the
 tools I use pretty often to work faster.
 
-### ✨ [rizz.sh](https://github.com/Gogoro/rizz)
+### ✨ [rizz.sh](https://github.com/oleherland/rizz.sh)
 
 A TUI for reviewing your own diffs before committing.
 Like GitHub's Files Changed tab, but cozy and in your terminal
@@ -46,7 +46,7 @@ Like GitHub's Files Changed tab, but cozy and in your terminal
 I use this quite often to review changes my agents has done in a repo before
 pushing it up to github.
 
-### 📝 [marg.sh](https://github.com/Gogoro/marg.sh)
+### 📝 [marg.sh](https://github.com/oleherland/marg.sh)
 
 A terminal markdown editor with vim keys and soft-wrapped prose.
 Now that there is so much markdown, I've used this to edit files faster
@@ -92,4 +92,4 @@ I've worked with a range of clients from no-revenues to $100M+ yearly revenues.
 
 ## 🏆 Trophies
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Gogoro&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=oleherland&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
